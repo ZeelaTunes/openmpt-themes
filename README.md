@@ -1,4 +1,4 @@
-# openmpt-themes
+# Zee's OpenMPT Themes
 A collection of themes for OpenMPT by ZeelaTunes.
 
 <table>
